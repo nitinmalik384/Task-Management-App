@@ -25,7 +25,7 @@ uvicorn app.main:app --reload
 ```bash
 cd frontend
 npm install
-echo "API_BASE_URL=http://127.0.0.1:8000" > .env
+echo "VITE_API_BASE=http://127.0.0.1:8000" > .env
 npm run dev
 ```
 
@@ -68,7 +68,7 @@ pytest -q
 SECRET_KEY=your-secret-key
 
 # Frontend  
-API_BASE_URL=http://127.0.0.1:8000
+VITE_API_BASE=http://127.0.0.1:8000
 ```
 
 ## Status Values
