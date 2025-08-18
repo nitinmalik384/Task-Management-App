@@ -15,13 +15,13 @@ def create_tables():
 app = FastAPI(title="Task Manager API", version="0.3.0")
 
 origins = [
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
+    # "http://localhost:5173",
+    # "http://127.0.0.1:5173",
     "https://task-management-app-git-main-nitinmalik384-7207s-projects.vercel.app/"
 ]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,          # use ["*"] only for development if needed
+    allow_origins=["*"],          # use ["*"] only for development if needed
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
